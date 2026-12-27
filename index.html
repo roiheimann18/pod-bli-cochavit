@@ -4,6 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>פודקאסט בלי כוכבית</title>
+    <meta name="description" content="סתיו שיר, אוהד מכבי ת&quot;א, מארח חברים לדבר על כדורגל וספורט בלי לעשות חשבון.">
+    <link rel="canonical" href="https://pod-bli-cokhavit.com/">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/images/icon-180.png">
+    <!-- Link preview (WhatsApp, Facebook, X) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:url" content="https://pod-bli-cokhavit.com/">
+    <meta property="og:title" content="פודקאסט בלי כוכבית | הכדורגל של האוהדים">
+    <meta property="og:description" content="סתיו שיר, אוהד מכבי ת&quot;א, מארח חברים לדבר על כדורגל וספורט בלי לעשות חשבון.">
+    <meta property="og:image" content="https://pod-bli-cokhavit.com/assets/images/share-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
+    <meta name="twitter:card" content="summary_large_image">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Heebo -->
@@ -30,10 +44,10 @@
     <style>
         body {
             background-color: #0f172a; /* slate-900 */
-            /* Add theme colors to background: yellow on right, red on left */
+            /* Add theme colors to background: yellow on right, blue on left */
             background-image: 
                 radial-gradient(ellipse 80vw 70vh at 100% 30%, rgba(250, 204, 21, 0.4) 0%, transparent 100%),
-                radial-gradient(ellipse 80vw 70vh at 0% 30%, rgba(239, 68, 68, 0.4) 0%, transparent 100%);
+                radial-gradient(ellipse 80vw 70vh at 0% 30%, rgba(37, 99, 235, 0.45) 0%, transparent 100%);
             background-attachment: fixed;
             color: #f8fafc; /* slate-50 */
         }
@@ -116,11 +130,6 @@
             </div>
         </section>
 
-        <!-- Wide Banner Section (Desktop) -->
-        <section class="hidden md:block w-full max-w-6xl mx-auto px-8 mb-16 opacity-80 hover:opacity-100 transition-opacity duration-500">
-             <img src="assets/images/cover-stav-wide.jpg" alt="Banner" class="w-full h-auto rounded-3xl shadow-xl">
-        </section>
-
         <!-- Episodes Section (Spotify Embed) -->
         <section class="bg-slate-800/40 py-16 md:py-24 border-y border-slate-800">
             <div class="max-w-4xl mx-auto px-4">
@@ -170,11 +179,14 @@
 
     <!-- Footer -->
     <footer class="bg-slate-950 py-10 text-center text-slate-500 text-sm border-t border-slate-800">
-        <p>&copy; 2024 פודקאסט בלי כוכבית. כל הזכויות שמורות.</p>
+        <p>&copy; <span id="year">2026</span> פודקאסט בלי כוכבית. כל הזכויות שמורות.</p>
         <p class="mt-2 text-slate-600 flex items-center justify-center gap-2">
             עם סתיו שיר
         </p>
     </footer>
 
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>
